@@ -1,16 +1,34 @@
-## Hi there 👋
+# Ajas Bakran
 
-<!--
-**DTiapan/DTiapan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Systems Engineer | AI Agent Evaluation & Reliability**
 
-Here are some ideas to get you started:
+I build and evaluate production-style AI agents, with a focus on tool use, trajectories, safety, reliability, and regression testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building
+
+- **EvalsFlow** — an AI evaluation platform for agentic systems
+- **Enterprise Incident Investigation Agent**
+- **Research & Decision Agent**
+- **AI Software Engineering / QA Agent**
+
+## Focus areas
+
+Python · FastAPI · PyTest · Docker · LLMs · AI Agents · RAG · Agent Evaluation · LLM-as-a-Judge · Observability · CI/CD · AI Safety · Reliability
+
+## What I care about
+
+- Agent tool calling and planning
+- Trajectory evaluation
+- Golden datasets and regression suites
+- Safety and red-teaming
+- Production readiness and observability
+
+## Writing and demos
+
+- Substack: coming soon
+- YouTube: coming soon
+- LinkedIn: coming soon
+
+## Contact
+
+- GitHub: [DTiapan](https://github.com/DTiapan)
