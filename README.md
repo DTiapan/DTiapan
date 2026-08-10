@@ -1,6 +1,6 @@
 # Ajas Bakran
 
-**AI Systems Engineer | AI Agent Evaluation & Reliability**
+**AI Agents Developer | AI Agent Evaluation & Reliability**
 
 I build and evaluate production-style AI agents, with a focus on tool use, trajectories, safety, reliability, and regression testing.
 
