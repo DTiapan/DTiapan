@@ -1,88 +1,38 @@
 # Ajas Bakran
 
-**AI Systems Engineer | AI Agent Evaluation & Reliability**
+**AI Engineer · AI Agents & LLM Evaluation · Python**
 
-I build and evaluate production-style AI systems, with a focus on AI agents, evaluation, reliability, and production engineering.
+I build AI agents for production and the evaluation systems that keep them reliable. 10+ years in software engineering and quality, now focused on agentic AI.
 
-## Focus Areas
+## What I've shipped
 
-### AI Systems & Agent Engineering
-- Generative AI & LLM Applications
-- AI Agents & Agentic AI Systems
-- Agentic Workflows & Multi-Agent Systems
-- Agent Planning, Reasoning & Orchestration
-- Tool Calling & Function Calling
-- LLM APIs & Structured Outputs
-- Context Management & Context Engineering
+- **Deal Management AI Agent (PubMatic)** — co-built the original proof of concept in a hackathon, then co-led its expansion into a production agent built with LangGraph and the OpenAI Agents SDK, with MCP tool integrations, RAG and guardrails. Agent-created deals have driven eight-figure (USD) media spend.
+- **Evaluation for that agent** — built the evaluation pipelines (golden datasets, LLM-as-a-judge with DeepEval, CI/CD quality gates). Traced hallucinations to missing context and reworked context management, cutting hallucinations by 90% before release.
 
-### AI Evaluation & Reliability
-- LLM / AI Agent Evaluation
-- Evaluation Frameworks & Evaluation Harnesses
-- Golden Datasets & Evaluation Datasets
-- Trajectory-based Evaluation
-- Tool-calling & Tool Correctness Evaluation
-- Planning, Reasoning & Task Completion Evaluation
-- LLM-as-a-Judge / Agent-as-a-Judge
-- Rubric-based Scoring & Judge Calibration
-- Regression Testing & Release Validation
-- Error Analysis & Failure Taxonomy
-- Production Readiness & Reliability
+## Projects
 
-### AI Safety & Responsible AI
-- Safety Evals
-- Red Teaming & Adversarial Testing
-- Prompt Injection & Jailbreaking
-- Robustness & Security Evaluation
-- Bias, Toxicity & Responsible AI
-- AI Safety & Alignment
+| Project | What it does | Stack |
+|---|---|---|
+| [AgentEval](https://github.com/DTiapan/AgentEval) | Open-source agent assurance: turns a PRD and an agent endpoint into reusable test suites with evidence-backed PASS / FAIL / UNVERIFIABLE verdicts | Python, FastAPI, React, Cloud Run |
+| [Recall](https://github.com/DTiapan/Recall) | Multi-tenant RAG platform: hybrid retrieval (Qdrant + BM25), reranking, citation validation, golden-dataset eval gates | Python, FastAPI, Qdrant, GCP |
+| [DocExtract](https://github.com/DTiapan/DocExtract) | Multimodal document extraction with vision-language models, schema and math validation, and human review | Python, FastAPI, Gemini |
+| [battery](https://github.com/DTiapan/battery) | Local memory for coding agents: MCP server with hybrid BM25 + vector search | Python, SQLite, ONNX |
+| [ai-agents-handbook](https://github.com/DTiapan/ai-agents-handbook) | Open-source guide and code for building AI agents, from basics to advanced | Python |
 
-### RAG & Knowledge Systems
-- Retrieval-Augmented Generation (RAG)
-- Agentic RAG
-- Retrieval & Semantic Search
-- Embeddings & Vector Databases
-- Knowledge Retrieval & Grounded Responses
-- Data Ingestion & Transformation
+## Stack
 
-### Production AI Engineering
-- Python & FastAPI
-- Backend APIs & Microservices
-- PostgreSQL & Redis
-- Docker & Kubernetes
-- CI/CD & MLOps
-- Observability, Tracing & Logging
-- Monitoring, Scaling & Reliability
-
-### LLM Engineering
-- Prompt Engineering
-- Embeddings
-- Fine-tuning
-- Generative AI
-- Task-specific Reasoning
-- Dynamic Adaptation
-
-### Data & Evaluation Engineering
-- Python, Pandas & SQL
-- PyTest
-- Statistical Testing
-- Precision, Recall & F1
-- Calibration & Confidence Thresholds
-- Dataset Splits & Data Leakage
-- Hidden Test Sets & Benchmark Suites
-- Model Comparison & Regression Analysis
+- **Agents:** LangGraph, OpenAI Agents SDK, LangChain, CrewAI, MCP, tool calling, context engineering
+- **Evaluation:** DeepEval, Langfuse, LLM-as-a-judge, golden datasets, trajectory evaluation, regression testing, CI/CD quality gates
+- **RAG:** embeddings, Qdrant, hybrid search, reranking, citation validation
+- **Engineering:** Python, FastAPI, Docker, GCP (Cloud Run), Azure AI Foundry, Jenkins, PyTest
 
 ## What I care about
 
 Building AI systems that can be **tested, measured, observed, and trusted** — not just systems that produce impressive demos.
 
-## Writing & Content
+## Writing & contact
 
-- **Weekly Newsletter — Grow with AI:** [growithai.substack.com](https://growithai.substack.com/)
+- **Newsletter — Grow with AI:** [growithai.substack.com](https://growithai.substack.com/)
 - **YouTube — Grow with AI:** [youtube.com/@grow_with_ai_now](https://www.youtube.com/@grow_with_ai_now)
-- **LinkedIn:** [linkedin.com/in/ajasbakran](https://linkedin.com/in/ajasbakran)
-
-## Contact
-
+- **LinkedIn:** [linkedin.com/in/ajasbakran](https://www.linkedin.com/in/ajasbakran)
 - **Email:** [bakran.ajas@gmail.com](mailto:bakran.ajas@gmail.com)
-- **LinkedIn:** [ajasbakran](https://linkedin.com/in/ajasbakran)
-- **GitHub:** [DTiapan](https://github.com/DTiapan)
